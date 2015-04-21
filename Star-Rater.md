@@ -1,5 +1,3 @@
-# Star Rater
-
 ## Challenge: 
 
 Create a working 5 star rater in Angular 2.
