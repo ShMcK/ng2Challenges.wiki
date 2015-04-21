@@ -2,7 +2,7 @@
 
 Create a functioning chat app in Angular 2.
 
-## [Setup](http://plnkr.co/edit/HVwIBo28kqeGyEphAkHh?p=preview) (angular2-alpha-20)
+## [Setup](http://plnkr.co/edit/yTy1Rk?p=preview) (angular2-alpha-20)
 
 ## [Demo](http://tympanus.net/Development/CreativeGooeyEffects/) (jQuery)
 
