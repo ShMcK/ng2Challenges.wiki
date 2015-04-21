@@ -9,4 +9,10 @@ Create a working TweetBox.
 [angular2-alpha-20 TweetBox](http://plnkr.co/edit/FKWi5qqBY6Gj3QIc1LFS)
 
 ##Solutions:
-NAME/@handle        ng2VERSION          COMMENTS
+
+```
+[Angular2Version](http://plnkr.co/edit/LINK)
+Name / @twitter
+Comments
+```
+
