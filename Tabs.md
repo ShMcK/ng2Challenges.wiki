@@ -6,7 +6,7 @@ Try to make your tabs dynamic. Hint: try using `@Parent()` & `For`
 
 ## [Demo](http://bootsnipp.com/snippets/featured/panels-with-nav-tabs) (Bootstrap)
 
-## [Setup](http://plnkr.co/edit/oYE9kxjkpPFTBZw9VrxJ?p=preview) (angular2-alpha-20)
+## [Setup](http://plnkr.co/edit/U4zw6D?p=preview) (angular2-alpha-20)
 
 ## Help
 
