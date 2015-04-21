@@ -8,6 +8,10 @@ Create a working TweetBox in Angular 2.
 
 ## [Example](http://bootsnipp.com/snippets/featured/sms-box) (jQuery)
 
+## Help
+
+* [Egghead.io Angular 2 Template Syntax](https://egghead.io/lessons/angularjs-angular-2-template-syntax)
+
 ## Solutions
 
 ```
