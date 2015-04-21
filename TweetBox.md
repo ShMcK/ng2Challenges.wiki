@@ -1,6 +1,6 @@
 #TweetBox
 
-![TweetBox](../images/TweetBoxSetup.png?raw=true "TweetBox Setup")
+![TweetBox](https://github.com/ShMcK/ng2Challenges/tree/master/images/TweetBoxSetup.png?raw=true "TweetBox Setup")
 
 ##Challenge: 
 
