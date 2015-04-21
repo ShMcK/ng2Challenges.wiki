@@ -4,9 +4,7 @@
 
 Create a working 5 star rater in Angular 2.
 
-### Example (jQuery)
-
-http://plnkr.co/edit/h0lQy1sC0ZQQYiUnDqYj?p=preview
+### [Example](http://bootsnipp.com/snippets/featured/functional-star-ratings) (jQuery)
 
 ### Setup: 
 
