@@ -4,9 +4,7 @@
 
 Create a working TweetBox.
 
-### Setup: 
-
-[angular2-alpha-20 TweetBox](http://plnkr.co/edit/FKWi5qqBY6Gj3QIc1LFS?p=preview)
+## [Setup](http://plnkr.co/edit/FKWi5qqBY6Gj3QIc1LFS?p=preview) (angular2-alpha-20)
 
 ## [Example](http://bootsnipp.com/snippets/featured/sms-box) (jQuery)
 
