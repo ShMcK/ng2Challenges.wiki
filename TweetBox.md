@@ -1,5 +1,7 @@
 #TweetBox
 
+![TweetBox](/images/TweetBoxSetup.png?raw=true "TweetBox Setup")
+
 ##Challenge: 
 
 Create a working TweetBox.
