@@ -1,4 +1,4 @@
-# Challenge
+## Challenge
 
 Create the iconic TodoMVC in Angular 2.
 
