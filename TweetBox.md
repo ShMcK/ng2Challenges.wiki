@@ -2,7 +2,7 @@
 
 ## Challenge
 
-Create a working TweetBox.
+Create a working TweetBox in Angular 2.
 
 ## [Setup](http://plnkr.co/edit/FKWi5qqBY6Gj3QIc1LFS?p=preview) (angular2-alpha-20)
 
