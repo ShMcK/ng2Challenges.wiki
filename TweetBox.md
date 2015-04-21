@@ -1,6 +1,6 @@
 #TweetBox
 
-![TweetBox](/images/TweetBoxSetup.png?raw=true "TweetBox Setup")
+![TweetBox](../images/TweetBoxSetup.png?raw=true "TweetBox Setup")
 
 ##Challenge: 
 
