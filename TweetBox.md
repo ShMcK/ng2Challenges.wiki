@@ -4,7 +4,7 @@
 
 Create a working TweetBox in Angular 2.
 
-## [Setup](http://plnkr.co/edit/FKWi5qqBY6Gj3QIc1LFS?p=preview) (angular2-alpha-20)
+## [Setup](http://plnkr.co/edit/dCrnAV?p=preview) (angular2-alpha-20)
 
 ## [Example](http://bootsnipp.com/snippets/featured/sms-box) (jQuery)
 
