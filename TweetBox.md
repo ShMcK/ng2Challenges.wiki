@@ -1,7 +1,5 @@
 #TweetBox
 
-![TweetBox](https://github.com/ShMcK/ng2Challenges/tree/master/images/TweetBoxSetup.png?raw=true "TweetBox Setup")
-
 ##Challenge: 
 
 Create a working TweetBox.
