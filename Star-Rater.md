@@ -10,6 +10,6 @@ Create a working 5 star rater in Angular 2.
 
 ```
 [Angular2Version](http://plnkr.co/edit/LINK)
-Name / @twitter
+YYYY-MM-DD Name/@twitter
 Comments
 ```
