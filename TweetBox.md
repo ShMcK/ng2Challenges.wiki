@@ -14,9 +14,7 @@ Create a working TweetBox in Angular 2.
 
 ## Solutions
 
-```
-[Angular2Version](http://plnkr.co/edit/LINK)
-Name / @twitter
-Comments
-```
+[Angular2-alpha10](http://plnkr.co/edit/yii9eY)
+2015-04-22 @Sh_Mck
+Issue: Not sure how to access the <input #message> value from the outer controller. Ideas?
 
