@@ -16,6 +16,6 @@ Try to make your tabs dynamic. Hint: try using `@Parent()` & `For`
 
 ## Solutions
 
-* [alpha-20](http://plnkr.co/edit/gtitTe)
-  2014-04-22 @Sh_McK
+* [alpha-20](http://plnkr.co/edit/gtitTe)<br>
+  2014-04-22 @Sh_McK<br>
   Heavily based on Pascal Precht's article listed above.
