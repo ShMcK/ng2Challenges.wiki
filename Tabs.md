@@ -15,3 +15,7 @@ Try to make your tabs dynamic. Hint: try using `@Parent()` & `For`
 * [Tabs in Angular 2](http://duncanjack.blogspot.kr/2015/03/tabs-in-angular-2.html)
 
 ## Solutions
+
+* [alpha-20](http://plnkr.co/edit/gtitTe)
+  2014-04-22 @Sh_McK
+  Heavily based on Pascal Precht's article listed above.
