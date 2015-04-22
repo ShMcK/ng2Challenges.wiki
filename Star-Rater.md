@@ -8,8 +8,6 @@ Create a working 5 star rater in Angular 2.
 
 ## Solutions:
 
-```
-[Angular2Version](http://plnkr.co/edit/LINK)
-YYYY-MM-DD Name/@twitter
-Comments
-```
+* [alpha-20](http://plnkr.co/edit/aq1kfa)
+  2015-04-22 @Sh_McK
+  Had trouble using attributes/component properties. Ideas?
