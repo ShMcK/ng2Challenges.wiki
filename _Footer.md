@@ -1,7 +1,7 @@
 Suggested solution posting format:
 ```
-Rating: ★★★☆☆
-[Angular2Version](http://plnkr.co/edit/LINK)<br>
+★★★☆☆<br> <!--completeness of solution-->
+[Angular2Version](plnkr.co/link)<br>
 YYYY-MM-DD Name/@twitter<br>
 Comments
 ```
