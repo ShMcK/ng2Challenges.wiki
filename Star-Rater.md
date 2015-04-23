@@ -8,6 +8,7 @@ Create a working 5 star rater in Angular 2.
 
 ## Solutions:
 
-* [alpha-20](http://plnkr.co/edit/aq1kfa?p=preview)<br>
+* ★★★☆☆<br>
+  [alpha-20](http://plnkr.co/edit/aq1kfa?p=preview)<br>
   2015-04-22 @Sh_McK<br>
   Had trouble using attributes/component properties. Ideas?
