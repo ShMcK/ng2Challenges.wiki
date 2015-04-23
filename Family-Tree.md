@@ -14,7 +14,7 @@ Communicate between components on a click. Categorize the hierarchical relations
 
 ## Help
 
-* Angular2 code documentation on [Element Injection Annotations](https://github.com/angular/angular/blob/master/modules/angular2/src/core/annotations/annotations.js)
+* Angular2 code documentation on [Injector Annotations](https://github.com/angular/angular/blob/master/modules/angular2/src/core/annotations/annotations.js)
 
 ## Solutions
 
