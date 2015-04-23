@@ -9,7 +9,7 @@ Create a working 5 star rater in Angular 2.
 ## Solutions:
 
 * ★★★☆☆<br>
-  [Demo](http://plnkr.co/edit/aq1kfa?p=preview)<br>
+  [Selectable Star Rater](http://plnkr.co/edit/aq1kfa?p=preview)<br>
   Version: alpha-20<br>
   2015-04-22 @Sh_McK<br>
   Had trouble using attributes/component properties. Ideas?
