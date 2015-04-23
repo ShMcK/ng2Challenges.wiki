@@ -13,7 +13,9 @@ Build a login form with Angular 2 Forms.
 
 ## Solutions:
 
-* ★★★☆☆<br>
-  [alpha-20](http://plnkr.co/edit/TGdv9t?p=preview)<br>
+* ★★☆☆☆<br>
+  [Login Form Demo](http://plnkr.co/edit/TGdv9t?p=preview)<br>
+  version: alpha-20<br>
   2015-04-23 @Sh_McK<br>
+  Experimenting with Angular 2 FormBuilder, ControlGroups, Controls<br>
   Unsure how to create custom Validators.
