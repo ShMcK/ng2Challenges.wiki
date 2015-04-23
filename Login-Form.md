@@ -13,6 +13,7 @@ Build a login form with Angular 2 Forms.
 
 ## Solutions:
 
-* [alpha-20](http://plnkr.co/edit/TGdv9t?p=preview)<br>
+* ★★★☆☆<br>
+  [alpha-20](http://plnkr.co/edit/TGdv9t?p=preview)<br>
   2015-04-23 @Sh_McK<br>
   Unsure how to create custom Validators.
