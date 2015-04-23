@@ -11,3 +11,5 @@ Create a functioning chat app in Angular 2.
 * [ng2chat](https://github.com/robwormald/ng2chat)
 
 ## Solutions
+
+* Be the first!
