@@ -12,3 +12,5 @@ Create the iconic TodoMVC in Angular 2.
 * [Angular2do Repo](https://github.com/gdi2290/angular2do)
 
 ## Solutions
+
+* Be the first!
