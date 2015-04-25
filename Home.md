@@ -1,4 +1,4 @@
-#Coding Project Wiki for Angular2
+#Coding Projects Wiki for Angular2
 
 I've found one of the best ways to struggle through a new framework is by trying out lots of basic demos, and looking at how other coders approach similar situations. Help contribute. Create your own.
 
