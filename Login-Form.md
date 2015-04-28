@@ -19,7 +19,7 @@ Build a login form with Angular 2 Forms.
   2015-04-28 @Sh_McK<br>
   Still needs debounce (and other ngModelOptions-like features).
 * ★★☆☆☆<br>
-  [Login Form Demo](http://plnkr.co/edit/TGdv9t?p=preview)<br>
+  [Login Form Demo](http://plnkr.co/edit/SaG07U?p=preview)<br>
   version: alpha-20<br>
   2015-04-23 @Sh_McK<br>
   Experimenting with Angular 2 FormBuilder, ControlGroups, Controls<br>
