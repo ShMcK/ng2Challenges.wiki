@@ -10,8 +10,6 @@ Create the iconic TodoMVC Todo List in Angular 2.
 ### [TweetBox](https://github.com/ShMcK/ng2Challenges/wiki/TweetBox)
 Create a working TweetBox.
 
-[Hassan's solution](http://plnkr.co/edit/711WIo9dZNtmfJTXIe2R?p=preview)
-
 ### [Star Rater](https://github.com/ShMcK/ng2Challenges/wiki/Star-Rater)
 ★★★☆☆
 Create a dynamic star rater.
