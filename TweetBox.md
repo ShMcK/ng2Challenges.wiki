@@ -14,6 +14,8 @@ Create a working TweetBox in Angular 2.
 
 ## Solutions
 
+[Hassan's solution](http://plnkr.co/edit/711WIo9dZNtmfJTXIe2R?p=preview)
+
 * ★★★★☆<br>
   [Local TweetBox](http://plnkr.co/edit/yii9eY?p=preview)<br>
   version: alpha-20<br/>
