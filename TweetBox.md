@@ -16,10 +16,14 @@ Create a working TweetBox in Angular 2.
 
 * ★★★★☆<br>
   [Local TweetBox](http://plnkr.co/edit/yii9eY?p=preview)<br>
-  [Hassan's solution](http://plnkr.co/edit/711WIo9dZNtmfJTXIe2R?p=preview)<br>
   version: alpha-20<br/>
   2015-04-22 @Sh_McK<br/>
   Issue: Not sure how to access the <input #message> value from the outer controller. Ideas?<br>
+
+* ★★★★☆<br>
+  [Hassan's solution](http://plnkr.co/edit/711WIo9dZNtmfJTXIe2R?p=preview)<br>
+  version: alpha-20<br>
+  2015-05-03 Hassan<br>
 
 * ★★★★☆<br>
   [Local TweetBox](http://plnkr.co/edit/yii9eY?p=preview)<br>
@@ -33,3 +37,13 @@ Create a working TweetBox in Angular 2.
   version: alpha-20<br>
   2015-05-02 @kimshako<br>
   Used same `new Control('')` hack
+
+* [tweet-box] (http://plnkr.co/edit/B6Qqh99WX3WiHhIwEw9x) <br>
+  version: alpha-20<br>
+  2015-05-02 Young Moon/@youngmmmoon<br>
+  Cheers
+
+* ★★☆☆☆<br>
+  [Hyunju's Tweet Box](http://plnkr.co/edit/e3TztGciuM3QJbZsLHwJ?p=preview)<br>
+  2015-05-02 Hyunju Choi/@kittytail38<br>
+  Comments: Ng2 That's Cool!
