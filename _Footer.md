@@ -7,6 +7,6 @@ Suggested solution posting format:
   Comments
 ```
 
-[tweet-box] (plnkr.co/edit/B6Qqh99WX3WiHhIwEw9x) <br>
+[tweet-box] (http://plnkr.co/edit/B6Qqh99WX3WiHhIwEw9x) <br>
 2015-05-02 Young Moon/@youngmmmoon<br>
 Cheers
