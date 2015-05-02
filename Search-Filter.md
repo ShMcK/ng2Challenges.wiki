@@ -8,7 +8,7 @@ Build a real-time search filter in Angular 2.
 
 ## Help
 
-* Suggest a helpful article/tutorial/video/example
+* [Angular2-tuber](https://github.com/alexhawkins/angular2-tuber)
 
 ## Solutions:
 
