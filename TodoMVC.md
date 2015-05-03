@@ -13,4 +13,9 @@ Create the iconic TodoMVC in Angular 2.
 
 ## Solutions
 
-* Be the first!
+* ★☆☆☆☆<br> <!--completeness of solution-->
+  [Buggy Todo MVC](http://plnkr.co/edit/yZpvo8?=preview)<br>
+  version: alpha-20
+  2015-05-03 @Sh_McK<br>
+  Still thinking in MVC patterns, and it's not helping with ng2.<br>
+  Still unclear how to properly use Form Controls, especially within a loop.
