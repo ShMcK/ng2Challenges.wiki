@@ -19,3 +19,9 @@ Create the iconic TodoMVC in Angular 2.
   2015-05-03 @Sh_McK<br>
   Still thinking in MVC patterns, and it's not helping with ng2.<br>
   Still unclear how to properly use Form Controls, especially within a loop.
+
+* ★★★★☆
+  [TodoMVC Express App](https://github.com/mwq27/ng2Challenge_todo)<br>
+  version: alpha-21<br>
+  2015-05-06 @mwq27<br>
+  Not sure how to clear a form control when the form is submitted. Control value only has a getter.
