@@ -23,5 +23,5 @@ Create the iconic TodoMVC in Angular 2.
 * ★★★★☆
   [TodoMVC Express App](https://github.com/mwq27/ng2Challenge_todo)<br>
   version: alpha-21<br>
-  2015-05-06 @mwq27<br>
+  2015-05-06 Marques Woodson/@mwq27<br>
   Not sure how to clear a form control when the form is submitted. Control value only has a getter.
