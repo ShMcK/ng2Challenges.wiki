@@ -17,3 +17,8 @@ Build a real-time search filter in Angular 2.
   version: alpha-20
   2015-05-03 @Sh_McK<br>
   Not sure of the easy way to use filters in ng2 yet.
+
+* ★★★★★<br>
+  [Live Updating Search](http://plnkr.co/edit/yYusjCTVBxVSNivxHCwV?p=preview)<br>
+  version: alpha.20
+  2015-05-09 Marques Woodson/@mwq27<br>
