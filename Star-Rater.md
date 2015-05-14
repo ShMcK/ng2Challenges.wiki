@@ -8,6 +8,11 @@ Create a working 5 star rater in Angular 2.
 
 ## Solutions:
 * ★★★★★<br>
+  [Hoverable Star Rater](http://plnkr.co/edit/i6qnfW?p=preview)<br>
+  version: alpha-23<br>
+  2015-05-14 @toliklevitsky<br>  
+
+* ★★★★★<br>
   [Selectable Star Rater](http://plnkr.co/edit/FrVS62?p=preview)<br>
   version: alpha-22<br>
   2015-05-12 @Sh_McK<br>
