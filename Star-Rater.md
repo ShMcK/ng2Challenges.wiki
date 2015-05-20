@@ -22,7 +22,6 @@ Create a working 5 star rater in Angular 2.
   2015-05-12 @Sh_McK<br>
   App properties can't exist on the bootstrapped root. 
   Putting the `<rater [max]=5 [value]=3>` inside the root worked.
-
 * ★★★☆☆<br>
   [Selectable Star Rater](http://plnkr.co/edit/aq1kfa?p=preview)<br>
   version: alpha-20<br>
