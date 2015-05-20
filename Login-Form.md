@@ -14,8 +14,8 @@ Build a login form with Angular 2 Forms.
 ## Solutions:
 * ★★★★☆<br>
   [Login Form with Custom Validators](http://plnkr.co/edit/f6andI?p=preview)<br>
-  version: alpha-23<br>
-  2015-05-14 @Sh_McK
+  version: alpha-24<br>
+  2015-05-20 @Sh_McK
   Still needs debounce (and other ngModelOptions-like features).
 * ★★★★☆<br>
   [Login Form with Custom Validators](http://plnkr.co/edit/0uG4f6?p=preview)<br>
